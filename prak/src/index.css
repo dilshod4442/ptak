@@ -1,0 +1,86 @@
+body {
+  zoom: 0.9;  /* 90% */
+}
+
+.blue{
+    background-color: rgba(22, 97, 153, 1);
+    padding-block: 150px;
+    max-width: 100%;
+
+}
+
+.div{
+    background-color: rgba(255, 255, 255, 1);
+
+}
+
+input{
+    padding-inline: 20px;
+    padding-block: 5px;
+}
+.div {
+  width: 320px;
+  margin: 50px auto;
+  padding:  100px 70px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  font-family: Arial, sans-serif;
+  position: relative;
+  bottom: 180px;
+}
+
+.div h2 {
+  color: #1d5d90;
+  margin-bottom: 25px;
+
+}
+
+.login,
+.div2 {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.login p,
+.div2 p {
+  margin: 0 0 6px 2px;
+  color: #7d7d7d;
+  font-size: 14px;
+}
+
+.login input,
+.div2 input {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #f3f3f3;
+  font-size: 14px;
+  outline: none;
+}
+
+.btn {
+  padding: 12px;
+  padding-inline: 151px;
+  background: #1d5d90;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.6s;
+  
+}
+
+.btn:hover {
+  background: #15458a;
+}
+body {
+  margin: 0;
+  background: #f5f6fa;
+}
+
